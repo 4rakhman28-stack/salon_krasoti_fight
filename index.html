@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEGANCE | Салон красоты</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#C5A880',
+                        dark: '#1A1A1A',
+                        light: '#F9F7F2',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest uppercase">Elegance</a>
+            <div class="hidden md:flex space-x-8 uppercase text-xs tracking-widest font-semibold">
+                <a href="index.html" class="text-accent">Главная</a>
+                <a href="pages/services.html" class="hover:text-accent transition">Услуги</a>
+                <a href="pages/gallery.html" class="hover:text-accent transition">Галерея</a>
+                <a href="pages/contacts.html" class="hover:text-accent transition">Контакты</a>
+            </div>
+            <button class="md:hidden">MENU</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="h-screen hero-bg flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h1 class="text-5xl md:text-7xl mb-6 font-serif italic">Искусство красоты</h1>
+            <p class="text-lg md:text-xl mb-8 tracking-widest uppercase font-light">Преобразите себя в руках профессионалов</p>
+            <a href="#booking" class="bg-white text-dark px-10 py-4 uppercase text-xs tracking-[0.2em] hover:bg-accent hover:text-white transition-all duration-500">Записаться</a>
+        </div>
+    </header>
+
+    <!-- Brief Services -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-serif mb-4">Наши Услуги</h2>
+            <div class="w-12 h-1 bg-accent mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4 aspect-[4/5]">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800" alt="Hair" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <h3 class="text-xl font-serif mb-2">Парикмахерский зал</h3>
+                <p class="text-sm text-gray-600 mb-4 leading-relaxed">Стильные стрижки, окрашивание любой сложности и уход для ваших волос.</p>
+                <a href="pages/services.html" class="text-xs uppercase tracking-widest border-b border-accent pb-1">Подробнее</a>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4 aspect-[4/5]">
+                    <img src="nogti.jpg" alt="Nails" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <h3 class="text-xl font-serif mb-2">Ногтевой сервис</h3>
+                <p class="text-sm text-gray-600 mb-4 leading-relaxed">Маникюр, педикюр и безупречное покрытие в уютной атмосфере.</p>
+                <a href="pages/services.html" class="text-xs uppercase tracking-widest border-b border-accent pb-1">Подробнее</a>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden mb-4 aspect-[4/5]">
+                    <img src="1-2.jpg" alt="Cosmetology" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <h3 class="text-xl font-serif mb-2">Косметология</h3>
+                <p class="text-sm text-gray-600 mb-4 leading-relaxed">Индивидуальные программы ухода за лицом и телом для вашей молодости.</p>
+                <a href="pages/services.html" class="text-xs uppercase tracking-widest border-b border-accent pb-1">Подробнее</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div>
+                <h4 class="text-2xl font-serif mb-6 italic">Elegance</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Создаем совершенство каждый день, вдохновляясь вашей красотой.</p>
+            </div>
+            <div>
+                <h5 class="uppercase text-xs tracking-widest mb-6">Контакты</h5>
+                <p class="text-sm text-gray-400 mb-2">ул. Примерная, 12, Москва</p>
+                <p class="text-sm text-gray-400 mb-2">+7 (999) 000-00-00</p>
+                <p class="text-sm text-gray-400">daily 10:00 - 21:00</p>
+            </div>
+            <div>
+                <h5 class="uppercase text-xs tracking-widest mb-6">Навигация</h5>
+                <ul class="text-sm text-gray-400 space-y-2">
+                    <li><a href="pages/services.html" class="hover:text-accent">Услуги</a></li>
+                    <li><a href="pages/gallery.html" class="hover:text-accent">Галерея</a></li>
+                    <li><a href="pages/contacts.html" class="hover:text-accent">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="uppercase text-xs tracking-widest mb-6">Подписаться</h5>
+                <input type="email" placeholder="Email" class="bg-transparent border-b border-gray-600 w-full py-2 text-sm focus:border-accent outline-none">
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-gray-800 mt-16 pt-8 text-center text-xs text-gray-500 uppercase tracking-widest">
+            © 2024 Elegance Beauty Salon. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
